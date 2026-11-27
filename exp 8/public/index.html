@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookShelf | Experiment 8</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>BookShelf</h1><p>Manage your personal book collection</p></header>
+  <main>
+    <section class="panel">
+      <h2 id="formTitle">Add a Book</h2>
+      <form id="bookForm">
+        <input id="title" placeholder="Book title" required>
+        <input id="author" placeholder="Author name" required>
+        <input id="year" type="number" placeholder="Publication year" required>
+        <button type="submit">Save Book</button><button type="button" id="cancel" class="muted" hidden>Cancel Edit</button>
+      </form>
+      <p id="status"></p>
+    </section>
+    <section><h2>Book Collection</h2><div id="books" class="books"></div></section>
+  </main>
+  <script src="app.js"></script>
+</body></html>
