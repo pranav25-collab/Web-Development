@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Member Portal</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell"><div class="brand">NOVA<span>MEMBERS</span></div><h1>Welcome aboard</h1><p class="intro">Create an account or sign in to your member space.</p>
+<div class="tabs"><button id="showLogin" class="active">Login</button><button id="showRegister">Register</button></div>
+<form id="authForm"><label id="nameLabel" hidden>Full name<input id="name" autocomplete="name"></label>
+<label>Email address<input id="email" type="email" required autocomplete="email"></label>
+<label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label>
+<button class="submit" type="submit" id="submitBtn">Sign in</button></form>
+<div id="profile" hidden></div><p id="message" role="status"></p></main><script src="app.js"></script></body></html>
